@@ -1,29 +1,34 @@
-# Welcome to your Lovable project
+# BolSahayak
 
-This project was built with [Lovable](https://lovable.dev).
+BolSahayak helps people prepare a clear civic complaint in Hindi or English by speaking or typing. It classifies common infrastructure issues and creates an editable draft; it does not submit complaints to public agencies.
 
-## Build with Lovable
-
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
-
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
-
-## Development
-
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+## Run locally
 
 ```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
+bun install
+bun run dev
+```
+
+Open the local address printed by Vite. The app does not require an account, API key, or backend service.
+
+## Use the app
+
+1. Choose Hindi or English.
+2. Tap the microphone and describe the problem, or type it into the text box.
+3. Review and edit the recognized words, then prepare the complaint.
+4. Listen to the draft, copy it, or start a new complaint.
+
+Voice recognition uses your browser's Web Speech support when available. Availability and recognition handling vary by browser; typed input is always available. Complaint categories and locations are estimated with local keyword rules and may need review. Drafts are not sent to BolSahayak, submitted to a government office, or assigned a tracking number.
+
+## Checks
+
+```sh
+bunx vitest run
 ```
 
 ## Built with
 
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
+- TanStack Start and React
+- TypeScript and Tailwind CSS
+- Browser Web Speech APIs
+- Local keyword-based complaint classification and drafting
